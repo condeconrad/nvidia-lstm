@@ -1,0 +1,8 @@
+{
+  "ticker": "NVDA",
+  "yfinance_version": "1.8.0",
+  "auto_adjust": true,
+  "rows": 2776,
+  "first_date": "2015-01-02",
+  "last_date": "2026-01-15"
+}

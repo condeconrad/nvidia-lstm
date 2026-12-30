@@ -1,0 +1,38 @@
+{
+  "mode": "full",
+  "finished_at": "2026-12-31T00:24:53",
+  "duration_seconds": 1328.3,
+  "n_windows": 24,
+  "n_test_days": 1508,
+  "feature_table_days": 2774,
+  "feature_table_first_day": "2015-01-05",
+  "feature_table_last_day": "2026-01-14",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "tuning_seeds": [
+    0,
+    1,
+    2
+  ],
+  "max_epochs": 50,
+  "chosen_config": {
+    "window": 60,
+    "units": 32,
+    "layers": 2
+  },
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "libraries": {
+    "python": "3.12.10",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "tensorflow": "2.21.0",
+    "keras": "3.15.1",
+    "yfinance": "1.8.0"
+  }
+}

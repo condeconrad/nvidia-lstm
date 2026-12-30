@@ -1,0 +1,13 @@
+# Środowisko wirtualne
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# System
+.DS_Store
+
+# Wyniki trybu --quick
+results_quick/
